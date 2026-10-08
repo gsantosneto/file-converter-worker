@@ -1,5 +1,12 @@
 file:
+  input-dir: ${INPUT_DIR}
   output-dir: ${OUTPUT_DIR}
+jodconverter:
+  local:
+    enabled: true
+    office-home: C:\Program Files\LibreOffice
+    port-numbers: 2002
+    max-tasks-per-process: 10
 spring:
   application:
     name: file-converter-worker
@@ -32,5 +39,7 @@ spring:
 logging:
   level:
     dev.gneto: DEBUG
+    org.jodconverter: ERROR
+    org.jodconverter.local.office.VerboseProcess: OFF
 server:
   port: 8081
